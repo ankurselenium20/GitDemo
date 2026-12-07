@@ -43,6 +43,8 @@ public class Selectdropdown
         driver.findElement(By.cssSelector("input[name='email']")).sendKeys("abc.kumar@gmail.com");
         driver.findElement(By.id("exampleInputPassword1")).sendKeys("abc");
         driver.findElement(By.id("exampleCheck1")).click();
+        driver.findElement(By.id("exampleCheck2")).click();
+        driver.findElement(By.id("exampleCheck3")).click();
        WebElement A= driver.findElement(By.id("exampleFormControlSelect1"));
        Select dropdown = new Select(A);
        dropdown.selectByIndex(1);
